@@ -4,15 +4,15 @@
   "source": {
     "id": "roman-commissioning",
     "url": "https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/",
-    "fetchedAt": "2026-11-28T14:20:47.845Z",
-    "contentHash": "sha256:605e794c9275561e08ae6c35101e2ea505492fd8c40d932fefbe32aaed1c6701",
-    "pageLastUpdated": "2026-11-28"
+    "fetchedAt": "2026-11-30T14:23:36.325Z",
+    "contentHash": "sha256:454f8a77cb938974a136b507b81874ab3aa71bd541e4b27923499cbe43be472c",
+    "pageLastUpdated": "2026-11-30"
   },
   "sections": [
     {
       "id": "where-is-roman",
       "heading": "Where is Roman?",
-      "text": "Roman is making its three-month journey from Earth to Sun-Earth Lagrange Point 2, or L2. Along the way, Roman is undergoing a process called commissioning, where systems are turned on, adjusted, calibrated, and prepared for science operations. Commissioning is the time for scientists and engineers to make sure that Roman is performing as expected. The schedule is subject to change as the team assesses and adjusts as needed. Visit the Roman Blog"
+      "text": "Roman completed its three-month journey from Earth to Sun-Earth Lagrange Point 2, or L2. Along the way, Roman is underwent a process called commissioning, where systems were turned on, adjusted, calibrated, and prepared for science operations. Commissioning is the time for scientists and engineers to make sure that Roman is performing as expected. Visit the Roman Blog"
     },
     {
       "id": "deployments",
