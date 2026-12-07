@@ -79,6 +79,10 @@ jobs:
         with:
           path: ./dist
 
+      - name: Wait for Pages artifact propagation
+        if: steps.deploy.outputs.deploy == 'true'
+        run: sleep 20
+
       - name: Deploy to GitHub Pages
         if: steps.deploy.outputs.deploy == 'true'
         uses: actions/deploy-pages@v4
