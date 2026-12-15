@@ -113,7 +113,7 @@
       "id": "l2",
       "title": "L2 orbit insertion",
       "timing": "~100 days after launch",
-      "status": "planned",
+      "status": "awaiting_confirmation",
       "description": "Roman enters its operational orbit around the Sun–Earth L2 region.",
       "source": "https://science.nasa.gov/blogs/roman/2026/08/31/nasas-roman-completes-first-mid-course-correction-burn/",
       "staleAfter": "2026-12-15T11:26:00Z"
